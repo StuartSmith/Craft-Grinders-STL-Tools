@@ -17,6 +17,8 @@ The app uses a tree-based navigation panel to organize tools and a detail panel 
 
 The **Cut Magnet Hole** screen is a drag-and-drop workflow for creating a cylindrical pocket in an STL.
 
+![Cut Magnet Hole Screen](images/CutHole.png)
+
 - You drop an `.stl` file into the input box.
 - The app auto-generates an output file path ending in `.6.5.stl` in the same folder.
 - Clicking **Cut Magnet Hole** runs the Python cutter with fixed parameters used by the app (`radius 3.25`, `height 2.5`, `axis z`, `position bottom`).
@@ -25,6 +27,8 @@ The **Cut Magnet Hole** screen is a drag-and-drop workflow for creating a cylind
 ### Make Water Tight Screen
 
 The **Make STL Water Tight** screen repairs a mesh to produce a watertight output suitable for downstream use.
+
+![Make Water Tight Screen](images/WaterTight.png)
 
 - You drop an `.stl` file into the input box.
 - The app auto-generates an output file path ending in `.watertight.stl` in the same folder.
