@@ -1,0 +1,11 @@
+﻿<APPLICATIONS>
+  <!-- Commenting out Temporarily Since the functionality is not finished<APPLICATION Name="I\O">
+    <ACTION Name="Copy Files" ClassToCreate="UserControlCopyFiles"></ACTION>
+  </APPLICATION>-->
+ 
+  <APPLICATION Name="STL TOOLS">
+    <ACTION Name="Cut Magnet Hole"  ClassToCreate="UserControlStlCutMagnetHole"/>
+    <ACTION Name="Make Water Tight"  ClassToCreate="UserControlStlMakeWaterTight"/>    
+  </APPLICATION>
+</APPLICATIONS>
+

@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>WPF_TreeView_Example</RootNamespace>
+    <AssemblyName>WPF-TreeView-Example</AssemblyName>
+    <ApplicationIcon>CutHole.ico</ApplicationIcon>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Applications.xml">
+      <LogicalName>WPF_TreeView_Example.Applications.xml</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PythonLib\cylinder_cut.py">
+      <LogicalName>WPF_TreeView_Example.PythonLib.cylinder_cut.py</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PythonLib\repair_until_watertight.py">
+      <LogicalName>WPF_TreeView_Example.PythonLib.repair_until_watertight.py</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PythonLib\cylinder_cut.json">
+      <LogicalName>WPF_TreeView_Example.PythonLib.cylinder_cut.json</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Fonts\Cormorant-wght.ttf" />
+    <Resource Include="Fonts\Cormorant-Italic-wght.ttf" />
+    <Resource Include="CutHole.ico" />
+    <Resource Include="TreeView\Images\Action.png" />
+    <Resource Include="TreeView\Images\Application.png" />
+  </ItemGroup>
+
+</Project>

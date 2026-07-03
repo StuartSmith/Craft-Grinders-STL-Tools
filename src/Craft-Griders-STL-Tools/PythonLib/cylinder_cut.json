@@ -1,0 +1,9 @@
+{
+  "radius": 3.25,
+  "height": 2.5,
+  "axis": "z",
+  "position": "bottom",
+  "center": null,
+  "sections": 64,
+  "ascii": false
+}
